@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kleinunternehmer-Rechnung online erstellen – kostenlos als PDF</title>
+<meta name="description" content="Rechnung nach § 19 UStG kostenlos online erstellen und als PDF laden – ohne Anmeldung, mit GiroCode. Läuft nur im Browser, nichts wird gesendet.">
+<meta name="campaign" content="tool-de-rechnung">
+<meta name="theme-color" content="#F5F5F2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0C0D0D" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://minhvblc.github.io/invoice/de/rechnung-erstellen.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kleinunternehmer-Rechnung erstellen – kostenlos, im Browser">
+<meta property="og:description" content="Rechnung nach § 19 UStG ausfüllen und als PDF herunterladen. Ohne Anmeldung, nichts wird gesendet.">
+<meta property="og:url" content="https://minhvblc.github.io/invoice/de/rechnung-erstellen.html">
+<link rel="icon" href="../icon.png">
+<link rel="preload" href="../fonts/geist-700.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="../site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Kleinunternehmer-Rechnung erstellen","url":"https://minhvblc.github.io/invoice/de/rechnung-erstellen.html",
+ "applicationCategory":"BusinessApplication","operatingSystem":"Browser","inLanguage":"de","isAccessibleForFree":true,
+ "offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}
+</script>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <a class="brand" href="../"><img src="../icon.png" alt="" width="32" height="32">Invoice</a>
+  <nav aria-label="Hauptmenü">
+    <a href="kleinunternehmer-rechnung.html">Pflichtangaben</a><a href="girocode-erstellen.html">GiroCode</a><a class="keep" href="../support.html">Support</a>
+    <a class="pill" href="#app">App laden</a>
+  </nav>
+</header>
+
+<main>
+<div class="tool-head">
+  <div>
+    <p class="crumb">Kostenloses Werkzeug · Kleinunternehmer · § 19 UStG</p>
+    <h1 class="display-2">Rechnung erstellen</h1>
+    <p class="lead">Für Kleinunternehmer: Formular ausfüllen, Vorschau prüfen, PDF laden. Ohne Umsatzsteuer, mit dem Hinweis nach § 19 UStG und auf Wunsch mit GiroCode zum Bezahlen.</p>
+  </div>
+  <div class="privacy-note">
+    <b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>Läuft nur in deinem Browser</b>
+    Kostenlos, ohne Anmeldung. Deine Eingaben werden nirgendwohin gesendet und nicht gespeichert.
+  </div>
+</div>
+
+<section id="generator" class="workbench invoice-bench" aria-label="Rechnungsgenerator">
+  <form id="form" class="invoice-form" autocomplete="off" onsubmit="return false">
+    <noscript><p class="err">Der Rechnungsgenerator braucht JavaScript – er läuft komplett in deinem Browser und sendet nichts.</p></noscript>
+    <fieldset>
+      <legend>01 · Von dir</legend>
+      <div class="field"><label for="senderName">Name oder Firma</label><input id="senderName" maxlength="80" placeholder="z. B. Holzwerkstatt Lindner"></div>
+      <div class="field"><label for="senderStreet">Straße und Hausnummer</label><input id="senderStreet" maxlength="80" placeholder="Lindenstraße 4"></div>
+      <div class="field-row">
+        <div class="field"><label for="senderCity">PLZ und Ort</label><input id="senderCity" maxlength="80" placeholder="04109 Leipzig"></div>
+        <div class="field"><label for="taxId">Steuernummer oder USt-IdNr.</label><input id="taxId" class="mono" maxlength="40" placeholder="231/815/08150"></div>
+      </div>
+      <div class="field"><label for="senderContact">E-Mail, Telefon <span class="opt">optional</span></label><input id="senderContact" maxlength="100" placeholder="post@beispiel.de · 0341 555 0123"></div>
+    </fieldset>
+
+    <fieldset>
+      <legend>02 · An</legend>
+      <div class="field"><label for="clientName">Kunde</label><input id="clientName" maxlength="80" placeholder="z. B. Anna Schmidt"></div>
+      <div class="field-row">
+        <div class="field"><label for="clientStreet">Straße und Hausnummer</label><input id="clientStreet" maxlength="80" placeholder="Karl-Liebknecht-Straße 20"></div>
+        <div class="field"><label for="clientCity">PLZ und Ort</label><input id="clientCity" maxlength="80" placeholder="04107 Leipzig"></div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>03 · Rechnung</legend>
+      <div class="field-row">
+        <div class="field"><label for="number">Rechnungsnummer</label><input id="number" class="mono" maxlength="30" placeholder="RE-2026-001"></div>
+        <div class="field"><label for="date">Rechnungsdatum</label><input id="date" type="date"></div>
+      </div>
+      <div class="field-row">
+        <div class="field"><label for="service">Leistungsdatum <span class="opt">optional</span></label><input id="service" maxlength="40" placeholder="z. B. 03.11.2026 oder Oktober 2026"></div>
+        <div class="field"><label for="dueDays">Zahlungsziel</label>
+          <select id="dueDays"><option value="">keine Angabe</option><option value="0">sofort</option><option value="7">7 Tage</option>
+            <option value="14" selected>14 Tage</option><option value="30">30 Tage</option></select></div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>04 · Positionen</legend>
+      <div class="items-head" aria-hidden="true"><span>Bezeichnung</span><span>Menge</span><span>Einzelpreis €</span><span></span></div>
+      <div class="items" id="items"></div>
+      <button class="btn add-item" type="button" id="addItem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Position hinzufügen</button>
+      <div class="field"><label for="note">Text unter der Rechnung <span class="opt">optional</span></label><textarea id="note" maxlength="400" rows="2" placeholder="z. B. Vielen Dank für Ihren Auftrag!"></textarea></div>
+    </fieldset>
+
+    <fieldset>
+      <legend>05 · Bezahlung <span class="opt" style="text-transform:none; letter-spacing:0; color:var(--label-3)">optional</span></legend>
+      <div class="field"><label for="iban">IBAN</label><input id="iban" class="mono" spellcheck="false" placeholder="DE89 3704 0044 0532 0130 00"></div>
+      <div class="field-row">
+        <div class="field"><label for="holder">Kontoinhaber <span class="opt">wenn anders</span></label><input id="holder" maxlength="70" placeholder="z. B. Jonas Lindner"></div>
+        <div class="field"><label for="bic">BIC <span class="opt">optional</span></label><input id="bic" class="mono" spellcheck="false" placeholder="COBADEFFXXX"></div>
+      </div>
+      <label class="check"><input type="checkbox" id="giro" checked>GiroCode auf die Rechnung drucken – dein Kunde scannt ihn mit der Banking-App, Betrag und Rechnungsnummer sind schon ausgefüllt.</label>
+      <label class="check"><input type="checkbox" id="madeWith" checked>Kleine Zeile „Erstellt mit Invoice“ in der Fußzeile</label>
+    </fieldset>
+  </form>
+
+  <div class="preview invoice-preview">
+    <div class="sticky">
+      <span class="kicker">Vorschau</span>
+      <div class="paper" id="paper" aria-label="Vorschau der Rechnung"></div>
+      <div class="total-line"><span>Gesamtbetrag</span><b id="total">0,00 €</b></div>
+      <div class="status" id="status" role="status" aria-live="polite"></div>
+      <button class="btn primary" type="button" id="download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>PDF herunterladen</button>
+      <p class="hint">Prüfe die Rechnung vor dem Versand. Nach dem Schließen der Seite sind die Eingaben weg.</p>
+    </div>
+  </div>
+</section>
+
+<section id="hinweise" class="explainer">
+  <div>
+    <h2>Was der Generator macht – und was nicht</h2>
+    <p>Er erstellt eine Rechnung mit den Angaben, die § 34a UStDV für Kleinunternehmer verlangt: deine und die Anschrift deines Kunden, deine Steuernummer,
+      das Datum, die Leistung und den Gesamtbetrag mit dem Hinweis auf § 19 UStG. Mehr dazu: <a href="kleinunternehmer-rechnung.html">Pflichtangaben und Muster</a>.</p>
+  </div>
+  <div class="col"><span class="kicker">Nur § 19 UStG</span><h3>Keine Umsatzsteuer</h3><p>Der Generator weist keine Umsatzsteuer aus. Bist du nicht Kleinunternehmer, passt diese Rechnung nicht für dich.</p></div>
+  <div class="col"><span class="kicker">PDF erlaubt</span><h3>Keine E-Rechnung nötig</h3><p>Als Kleinunternehmer darfst du Rechnungen als PDF oder auf Papier schicken (§ 34a Satz 4 UStDV). Ein E-Rechnungsformat erzeugt diese Seite nicht.</p></div>
+  <div class="col"><span class="kicker">Nichts gespeichert</span><h3>Nummern selbst führen</h3><p>Die Seite merkt sich keine Kunden und keine Rechnungsnummern. Führe deine Nummern fortlaufend und bewahre jede Rechnung auf.</p></div>
+</section>
+</main>
+</div>
+
+<section id="app" class="on-forest cta-band">
+<div class="wrap inner">
+  <div>
+    <span class="kicker">Mit der App Invoice</span>
+    <h2>Jede Woche Rechnungen? Dann lieber am Handy</h2>
+    <ol>
+      <li>Kunden und Leistungen einmal anlegen – Rechnungsnummern zählen automatisch weiter.</li>
+      <li>Angebot schreiben und mit einem Tippen in eine Rechnung umwandeln.</li>
+      <li>Anzahlungen erfassen und sehen, was jeder Kunde noch schuldet.</li>
+    </ol>
+    <p class="small" style="color:var(--on-forest-2); margin-top:18px">Offline und ohne Konto; deine Daten bleiben auf deinem Gerät. Die ersten 3 Rechnungen sind kostenlos.</p>
+  </div>
+  <div class="store-buttons">
+    <a class="store-btn primary" data-store="ios" href="https://apps.apple.com/app/apple-store/id6825215204?pt=129653392&amp;mt=8&amp;ct=tool-de-rechnung">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>
+      <span><span class="sub">Laden im</span><span class="main">App Store</span></span></a>
+    <a class="store-btn secondary" data-store="android" href="https://play.google.com/store/apps/details?id=com.minh.invoice&amp;referrer=utm_source%3Dtool%26utm_medium%3Dweb%26utm_campaign%3Dtool-de-rechnung">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>
+      <span><span class="sub">Jetzt bei</span><span class="main">Google Play</span></span></a>
+    <p class="microcopy">KOSTENLOS STARTEN · OHNE KONTO · OFFLINE</p>
+  </div>
+</div>
+</section>
+
+<div class="wrap">
+  <p class="sources">Stand: 11. November 2026. Quellen: <a href="https://www.gesetze-im-internet.de/ustg_1980/__19.html">§ 19 UStG</a>,
+    <a href="https://www.gesetze-im-internet.de/ustdv_1980/__34a.html">§ 34a UStDV</a>. Die PDF-Erzeugung nutzt
+    <a href="../tools/vendor/pdf-lib.LICENSE.txt">pdf-lib</a> (MIT-Lizenz), geladen von dieser Website. Ohne Gewähr – keine Rechts- oder Steuerberatung.</p>
+</div>
+
+<footer class="site">
+<div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../"><img src="../icon.png" alt="" width="32" height="32">Invoice</a>
+      <p class="about">Eine App von Nguyen Minh, einem unabhängigen Entwickler. Keine Steuer- oder Rechtsberatung.</p></div>
+    <div><h2>App</h2><ul><li><a href="../">Startseite</a></li><li><a href="../support.html">Support</a></li><li><a href="../privacy.html#website-de">Datenschutz</a></li>
+      <li><a href="../terms.html">Nutzungsbedingungen</a></li><li><a href="../impressum.html" hreflang="de">Impressum</a></li></ul></div>
+    <div><h2>Werkzeuge &amp; Ratgeber</h2><ul><li><a href="rechnung-erstellen.html" hreflang="de">Kleinunternehmer-Rechnung erstellen</a></li>
+      <li><a href="girocode-erstellen.html" hreflang="de">GiroCode erstellen</a></li>
+      <li><a href="kleinunternehmer-rechnung.html" hreflang="de">Rechnung als Kleinunternehmer</a></li>
+      <li><a href="../ch/qr-rechnung.html" hreflang="de-CH">QR-Rechnung erstellen</a></li>
+      <li><a href="../fr/facture-auto-entrepreneur.html" hreflang="fr">Facture auto-entrepreneur</a></li>
+      <li><a href="../nl/factuur-zzp.html" hreflang="nl">Factuur maken als zzp'er</a></li>
+      <li><a href="../en/deposit-invoice.html" hreflang="en">How to invoice a deposit</a></li></ul></div>
+  </div>
+</div>
+</footer>
+<script src="../tools/epc.js"></script>
+<script src="../tools/rechnung.js"></script>
+<script>
+(function () {
+  var R = window.InvoiceRechnung, E = window.InvoiceEPC;
+  var $ = function (id) { return document.getElementById(id); };
+  var FIELDS = ["senderName", "senderStreet", "senderCity", "taxId", "senderContact", "clientName", "clientStreet", "clientCity",
+    "number", "date", "service", "dueDays", "note", "iban", "holder", "bic"];
+  var items = [{ desc: "", qty: "1", price: "" }];
+  var current = null, pending = false;
+
+  function today() { var d = new Date(); return new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); }
+  $("date").value = today();
+
+  function renderItems() {
+    var box = $("items"); box.innerHTML = "";
+    items.forEach(function (it, i) {
+      var row = document.createElement("div"); row.className = "item";
+      row.innerHTML = '<input class="desc" maxlength="200" placeholder="Bezeichnung" aria-label="Bezeichnung Position ' + (i + 1) + '">' +
+        '<input class="mono qty" inputmode="decimal" placeholder="Menge" aria-label="Menge Position ' + (i + 1) + '">' +
+        '<input class="mono price" inputmode="decimal" placeholder="Preis €" aria-label="Einzelpreis in Euro, Position ' + (i + 1) + '">' +
+        '<button class="remove" type="button" aria-label="Position ' + (i + 1) + ' entfernen">×</button>';
+      var desc = row.querySelector(".desc"), q = row.querySelector(".qty"), p = row.querySelector(".price");
+      desc.value = it.desc; q.value = it.qty; p.value = it.price;
+      desc.addEventListener("input", function () { it.desc = desc.value; schedule(); });
+      q.addEventListener("input", function () { it.qty = q.value; schedule(); });
+      p.addEventListener("input", function () { it.price = p.value; schedule(); });
+      row.querySelector(".remove").addEventListener("click", function () {
+        items.splice(i, 1);
+        if (!items.length) items.push({ desc: "", qty: "1", price: "" });
+        renderItems(); schedule();
+      });
+      box.appendChild(row);
+    });
+  }
+
+  function read() {
+    var raw = { items: items, giro: $("giro").checked, madeWith: $("madeWith").checked };
+    FIELDS.forEach(function (id) { raw[id] = $(id).value; });
+    raw.ibanValid = raw.iban.trim() ? E.isSEPAIBAN(raw.iban) : null;
+    $("iban").setAttribute("aria-invalid", raw.ibanValid === false ? "true" : "false");
+    return raw;
+  }
+
+  function giroFor(inv, raw, notes) {
+    if (!raw.giro || !inv.bank) return null;
+    var r = E.build({ name: inv.bank.holder, iban: inv.bank.iban, bic: inv.bank.bic, amountMinor: inv.total, reference: inv.number, autoRF: false });
+    if (r.error) {
+      notes.push({ "epc.bic": "Für diese IBAN braucht der GiroCode die BIC – ohne BIC wird er weggelassen.",
+        "epc.tooLong": "Der GiroCode wird weggelassen: Kontoinhaber oder Rechnungsnummer sind zu lang dafür." }[r.error] || "Der GiroCode wird weggelassen.");
+      return null;
+    }
+    return E.encodeQR(r.ok);
+  }
+
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+
+  function update() {
+    pending = false;
+    var raw = read(), r = R.build(raw), notes = [];
+    var inv = r.inv || r.draft;
+    if (inv.total > 0 && inv.bank && raw.ibanValid) inv.qr = giroFor(inv, raw, notes);
+    current = r.inv ? inv : null;
+    $("total").textContent = R.money(inv.total);
+
+    var changed = Object.keys(r.changed);
+    if (changed.length) notes.push("Im PDF umgeschrieben, weil die Standardschrift diese Zeichen nicht kennt: " +
+      changed.map(function (k) { return k + " → " + r.changed[k]; }).join(", ") + ".");
+    var html = "";
+    if (r.errors.length) html += r.errors.map(esc).join("<br>");
+    if (r.missing.length) html += (html ? "<br>" : "") + "Noch offen:<ul><li>" + r.missing.map(esc).join("</li><li>") + "</li></ul>";
+    if (notes.length) html += (html ? "<br>" : "") + notes.map(esc).join("<br>");
+    var st = $("status");
+    st.className = "status" + (r.inv ? " ready" : "");
+    st.innerHTML = r.inv ? "Alle Felder sind ausgefüllt – bitte vor dem Versand prüfen." + (html ? "<br>" + html : "") : html;
+    draw(inv);
+  }
+
+  function draw(inv) {
+    var paper = $("paper"), width = paper.clientWidth || 380, dpr = Math.min(window.devicePixelRatio || 1, 3);
+    var probe = document.createElement("canvas").getContext("2d");
+    var pages = R.layout(inv, R.canvasMeasure(probe));
+    while (paper.children.length > pages.length) paper.lastChild.remove();
+    pages.forEach(function (ops, i) {
+      var c = paper.children[i] || paper.appendChild(document.createElement("canvas"));
+      var h = Math.round(width * R.PAGE.H / R.PAGE.W);
+      c.width = Math.round(width * dpr); c.height = Math.round(h * dpr);
+      c.setAttribute("role", "img"); c.setAttribute("aria-label", "Seite " + (i + 1) + " von " + pages.length);
+      R.drawCanvas(c.getContext("2d"), ops, width * dpr / R.PAGE.W);
+    });
+  }
+
+  function schedule() { if (!pending) { pending = true; requestAnimationFrame(update); } }
+
+  var libPromise = null;
+  function loadPdfLib() {
+    if (window.PDFLib) return Promise.resolve(window.PDFLib);
+    libPromise = libPromise || new Promise(function (resolve, reject) {
+      var s = document.createElement("script"); s.src = "../tools/vendor/pdf-lib.min.js";
+      s.onload = function () { resolve(window.PDFLib); };
+      s.onerror = function () { libPromise = null; reject(new Error("load")); };
+      document.head.appendChild(s);
+    });
+    return libPromise;
+  }
+
+  $("download").addEventListener("click", function () {
+    update();
+    if (!current) { $("status").scrollIntoView({ block: "nearest", behavior: "smooth" }); return; }
+    var inv = current, btn = $("download");
+    btn.disabled = true;
+    loadPdfLib().then(function (PDFLib) { return R.toPDF(PDFLib, inv); }).then(function (bytes) {
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([bytes], { type: "application/pdf" }));
+      a.download = "Rechnung_" + inv.number.replace(/[^A-Za-z0-9._-]+/g, "-") + ".pdf";
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000);
+    }).catch(function () {
+      $("status").className = "status";
+      $("status").textContent = "Das PDF konnte nicht erstellt werden. Bitte lade die Seite neu und versuche es noch einmal.";
+    }).then(function () { btn.disabled = false; });
+  });
+
+  $("addItem").addEventListener("click", function () {
+    items.push({ desc: "", qty: "1", price: "" }); renderItems(); schedule();
+    var rows = $("items").querySelectorAll(".desc"); rows[rows.length - 1].focus();
+  });
+  FIELDS.concat(["giro", "madeWith"]).forEach(function (id) { $(id).addEventListener("input", schedule); $(id).addEventListener("change", schedule); });
+  if (window.ResizeObserver) new ResizeObserver(schedule).observe($("paper"));
+  renderItems(); update();
+})();
+</script>
+<script src="../store-links.js"></script>
+</body>
+</html>

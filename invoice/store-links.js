@@ -13,7 +13,7 @@
   var PLAY_ID = "com.minh.invoice";
   // Provider token của tài khoản Apple (ASC › App Analytics › tạo campaign link sẽ thấy pt=…). Để trống thì
   // App Store vẫn ghi nguồn "Web referrer" theo tên miền, chỉ không tách được theo campaign.
-  var APPLE_PT = "";
+  var APPLE_PT = "129653392";
 
   var params = new URLSearchParams(location.search);
   var meta = document.querySelector('meta[name="campaign"]');

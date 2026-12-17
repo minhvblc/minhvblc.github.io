@@ -24,13 +24,14 @@
 
 <section id="en" lang="en">
 <h1>Privacy Policy</h1>
-<p class="meta">Invoice for iOS and Android, and this website · Last updated 28 October 2026</p>
+<p class="meta">Invoice for iOS and Android, and this website · Last updated 16 December 2026</p>
 <div class="card">
 <p><strong>In short:</strong> Invoice works fully without an account and we run no server for it: your business data stays on your device and is never sent to us.
 If you tap the button to fetch an exchange rate, the app downloads public exchange rates from an official source such as the European Central Bank;
 that request contains only currency codes and a date.
-The free plan shows ads from Google AdMob and its partners, which may use your device's advertising identifier according to your consent choices.
-Those ad providers also collect identifiers, usage and diagnostic data to measure ads.
+On Android, the free plan shows ads from Google AdMob and its partners, which may use your device's advertising identifier according to your consent choices;
+those ad providers also collect identifiers, usage and diagnostic data to measure ads.
+From version 1.1.2, the iPhone and iPad app shows no ads and no longer contains the software that showed them (section 4).
 To improve the app, it sends usage statistics and crash reports to Google Firebase, never with your business data; you can turn this off in the app (section 5).
 Pro subscriptions are processed by Apple or Google. This website sets no cookies and runs no analytics (see section 12).</p>
 </div>
@@ -61,18 +62,21 @@ privacy policy (for the ECB, its <a href="https://data.ecb.europa.eu/privacy-sta
 The rate, its date and its source are saved with the document on your device. Nothing is downloaded unless you tap the button,
 and you can always type a rate yourself.</p>
 
-<h2>4. Advertising (free plan only)</h2>
-<p>The free plan shows ads served by Google AdMob, which may fill them through its mediation partners AppLovin, Meta Audience Network and Unity Ads.
+<h2>4. Advertising (Android free plan; iOS before version 1.1.2)</h2>
+<p><strong>iPhone and iPad:</strong> from version 1.1.2 the app shows no ads on any plan, and the software that showed them
+(the Google Mobile Ads SDK and Google's consent SDK) has been removed. It does not ask for permission to track you, so it cannot read the advertising identifier (IDFA).
+The rest of this section applies to the Android app, and to iOS versions before 1.1.2 until you update.</p>
+<p>On Android (and in iOS versions before 1.1.2), the free plan shows ads served by Google AdMob, which may fill them through its mediation partners AppLovin, Meta Audience Network and Unity Ads.
 To serve and measure ads, prevent fraud and limit how often you see an ad, these providers may collect or receive:</p>
 <ul>
-  <li>device and advertising identifiers — the Android Advertising ID, and on iOS the IDFA only if you allow tracking;</li>
+  <li>device and advertising identifiers — the Android Advertising ID; in iOS versions before 1.1.2, the IDFA only if you allowed tracking;</li>
   <li>IP address and approximate location derived from it;</li>
   <li>device information such as model, operating system, language and app version;</li>
   <li>interactions with ads and related diagnostic data.</li>
 </ul>
 <p>They never receive your invoices, customers or other business data. Ads are personalised only where you have given consent.
 Before any ad is requested, the app shows Google's consent message where the law requires it (for example in the EEA, the UK, Switzerland and some US states),
-and on iOS Apple's tracking prompt. You can change your choices at any time in the app under <em>Settings › Ad privacy choices</em> (shown where applicable),
+and, in iOS versions before 1.1.2, Apple's tracking prompt. You can change your choices at any time in the app under <em>Settings › Ad privacy choices</em> (shown where applicable),
 in iOS <em>Settings › Privacy &amp; Security › Tracking</em>, or in Android <em>Settings › Privacy › Ads</em>.
 Invoice Pro has no ads and requests none.</p>
 <p>Provider policies: <a href="https://policies.google.com/technologies/partner-sites">Google</a>,
@@ -84,23 +88,33 @@ Invoice Pro has no ads and requests none.</p>
 provided by Google (Google Ireland Limited in the EEA, the UK and Switzerland; Google LLC elsewhere) as our processor. They receive:</p>
 <ul>
   <li>which steps are used, such as finishing setup, issuing or sharing a document, recording a payment, opening the Pro screen and the result of a purchase,
-    with only the document type, the sharing method, the plan and the country and currency you chose for your business;</li>
-  <li>a random identifier created for this installation of the app (not the IDFA or the Advertising ID, which Firebase does not collect);</li>
+    with only fixed labels, yes/no values and counts: for example the document type, the sharing method, the plan, the country, currency and trade
+    you chose for your business, the PDF template and accent colour picked during setup, and how many lines a quick draft had;</li>
+  <li>on Android (and in iOS versions before 1.1.2), in the free plan: that an ad was shown or could not be shown, with its position in the app, its format,
+    the ad network that supplied it and the estimated revenue of that impression;</li>
+  <li>on iPhone and iPad: whether this installation came from one of our own ads for the app in the App Store (Apple Ads) and, if so, the campaign, ad group
+    and keyword numbers that Apple provides; the app asks Apple for this once per installation, without the IDFA, and the numbers do not identify you.
+    We use them only to see which of our own ads lead to installs and purchases;</li>
+  <li>a random identifier created for this installation of the app and, on iPhone and iPad, the identifier Apple assigns to the apps of one developer
+    on your device (IDFV); not the IDFA or the Advertising ID, which Firebase does not collect;</li>
   <li>device information such as model, operating system, language, app version and approximate country derived from the IP address;</li>
   <li>for crashes: the technical crash report (the code that failed and the device state, such as free memory).</li>
 </ul>
-<p>They never include your documents, customers, items, amounts, names or other business data, and Firebase is not used for advertising.
+<p>They never include your documents, customers, items, document amounts, names or other business data, and Firebase is not used to show or personalise ads.
+Our Firebase project is linked to our Google Ads account so that Google can report how many installs and first opens came from our own ads for the app;
+the app sends no advertising identifier for this.
 You can turn this off at any time in the app under <em>Settings › Privacy › Share usage statistics &amp; crash reports</em>; reports waiting to be sent are then deleted.
 Google keeps analytics events for up to 14 months and crash reports for 90 days. Data may be processed on Google's servers outside your country, including in the US,
 under the EU–US Data Privacy Framework and Google's standard contractual clauses. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 
 <h2>6. Purchases</h2>
 <p>Invoice Pro subscriptions are sold and billed by the Apple App Store or Google Play. We never receive your payment details.
-The app reads the status of your purchase from the store on your device to unlock Pro; nothing about it is sent to us.</p>
+The app reads the status of your purchase from the store on your device to unlock Pro. Apart from the usage statistics of section 5
+(such as which plan was chosen, its price and whether the purchase went through, unless you turned them off), nothing about it is sent to us.</p>
 
 <h2>7. What we do not do</h2>
 <ul>
-  <li>No use of usage statistics or crash reports for advertising, and no link between them and your identity or advertising identifiers. In the free plan, the advertising providers in section 4 measure ads and may use the IDFA or Advertising ID for tracking, only with your consent where required.</li>
+  <li>No use of usage statistics or crash reports to show or personalise ads, and no link between them and your identity or advertising identifiers. In the free plan on Android (and in iOS versions before 1.1.2), the advertising providers in section 4 measure ads and may use the Advertising ID or IDFA for tracking, only with your consent where required. From version 1.1.2 the iOS app does not track you.</li>
   <li>No selling of the data you enter or sharing it with advertising partners.</li>
   <li>No collection of data from children: the app is a business tool not directed at children.</li>
 </ul>
@@ -113,9 +127,9 @@ Data held by advertising and exchange-rate providers is kept according to their 
 
 <h2>9. Your rights</h2>
 <p>You can view, correct, export (backup) and delete the business data on your device in the app.
-Depending on where you live (for example under the GDPR or US state privacy laws) you can withdraw consent to personalised ads at any time with the controls above,
+Depending on where you live (for example under the GDPR or US state privacy laws) you can withdraw consent to personalised ads (where ads are shown, section 4) at any time with the controls above,
 and contact the advertising providers about the data they process. Our legal bases are your consent for personalised advertising and device storage access,
-and our legitimate interest in showing non-personalised ads and preventing ad fraud in the free plan, and in keeping the app working and improving it
+and our legitimate interest in showing non-personalised ads and preventing ad fraud in the free plan (where ads are shown, section 4), and in keeping the app working and improving it
 with the usage statistics and crash reports of section 5, which you can object to at any time with the switch in the app. For any question or request, write to
 <a href="mailto:ngducminhvblc@gmail.com">ngducminhvblc@gmail.com</a>.</p>
 
@@ -139,13 +153,14 @@ under the <a href="https://docs.github.com/en/site-policy/privacy-policies/githu
 
 <section id="vi" lang="vi">
 <h1>Chính sách quyền riêng tư</h1>
-<p class="meta">Invoice cho iOS và Android, và website này · Cập nhật ngày 28/10/2026</p>
+<p class="meta">Invoice cho iOS và Android, và website này · Cập nhật ngày 16/12/2026</p>
 <div class="card">
 <p><strong>Tóm tắt:</strong> Hoạt động đầy đủ không cần tài khoản và chúng tôi không vận hành máy chủ nào cho ứng dụng: dữ liệu kinh doanh nằm trên thiết bị và không bao giờ được gửi cho chúng tôi.
 Nếu bạn chạm nút lấy tỷ giá, ứng dụng tải tỷ giá công khai từ một nguồn chính thức như Ngân hàng Trung ương châu Âu;
 yêu cầu đó chỉ chứa mã tiền tệ và ngày.
-Bản miễn phí hiển thị quảng cáo từ Google AdMob và đối tác; họ có thể dùng định danh quảng cáo của thiết bị theo lựa chọn đồng ý của bạn.
-Các bên quảng cáo này cũng thu định danh, dữ liệu sử dụng và chẩn đoán để đo lường quảng cáo.
+Trên Android, bản miễn phí hiển thị quảng cáo từ Google AdMob và đối tác; họ có thể dùng định danh quảng cáo của thiết bị theo lựa chọn đồng ý của bạn
+và thu định danh, dữ liệu sử dụng và chẩn đoán để đo lường quảng cáo.
+Từ phiên bản 1.1.2, ứng dụng trên iPhone và iPad không hiển thị quảng cáo và không còn chứa phần mềm hiển thị quảng cáo (mục 4).
 Để cải thiện ứng dụng, ứng dụng gửi thống kê sử dụng và báo cáo crash tới Google Firebase, không bao giờ kèm dữ liệu kinh doanh của bạn; bạn có thể tắt trong ứng dụng (mục 5).
 Gói Pro do Apple hoặc Google xử lý thanh toán. Website này không dùng cookie và không chạy công cụ phân tích (xem mục 12).</p>
 </div>
@@ -176,18 +191,21 @@ thấy địa chỉ IP và thông tin kỹ thuật cơ bản như phiên bản �
 theo chính sách quyền riêng tư của mình (với ECB là <a href="https://data.ecb.europa.eu/privacy-statement-ecb-data-portal">tuyên bố quyền riêng tư</a> của họ).
 Tỷ giá, ngày và nguồn được lưu cùng chứng từ trên thiết bị. Ứng dụng không tải gì nếu bạn không chạm nút, và bạn luôn có thể tự nhập tỷ giá.</p>
 
-<h2>4. Quảng cáo (chỉ bản miễn phí)</h2>
-<p>Bản miễn phí hiển thị quảng cáo do Google AdMob cung cấp, có thể lấy từ các đối tác dàn xếp (mediation) AppLovin, Meta Audience Network và Unity Ads.
+<h2>4. Quảng cáo (bản miễn phí trên Android; iOS trước phiên bản 1.1.2)</h2>
+<p><strong>iPhone và iPad:</strong> từ phiên bản 1.1.2, ứng dụng không hiển thị quảng cáo ở bất kỳ gói nào, và phần mềm hiển thị quảng cáo
+(Google Mobile Ads SDK và SDK xin đồng ý của Google) đã được gỡ. Ứng dụng không xin quyền theo dõi nên không đọc được định danh quảng cáo (IDFA).
+Phần còn lại của mục này áp dụng cho ứng dụng Android, và cho các phiên bản iOS trước 1.1.2 cho đến khi bạn cập nhật.</p>
+<p>Trên Android (và các phiên bản iOS trước 1.1.2), bản miễn phí hiển thị quảng cáo do Google AdMob cung cấp, có thể lấy từ các đối tác dàn xếp (mediation) AppLovin, Meta Audience Network và Unity Ads.
 Để hiển thị và đo lường quảng cáo, chống gian lận và giới hạn tần suất, các bên này có thể thu thập hoặc nhận:</p>
 <ul>
-  <li>định danh thiết bị và định danh quảng cáo — Android Advertising ID; trên iOS chỉ có IDFA nếu bạn cho phép theo dõi;</li>
+  <li>định danh thiết bị và định danh quảng cáo — Android Advertising ID; ở các phiên bản iOS trước 1.1.2 là IDFA, chỉ khi bạn đã cho phép theo dõi;</li>
   <li>địa chỉ IP và vị trí gần đúng suy ra từ IP;</li>
   <li>thông tin thiết bị như dòng máy, hệ điều hành, ngôn ngữ, phiên bản ứng dụng;</li>
   <li>tương tác với quảng cáo và dữ liệu chẩn đoán liên quan.</li>
 </ul>
 <p>Họ không bao giờ nhận hoá đơn, khách hàng hay dữ liệu kinh doanh khác của bạn. Quảng cáo chỉ được cá nhân hoá khi bạn đồng ý.
 Trước khi yêu cầu quảng cáo, ứng dụng hiển thị thông báo xin đồng ý của Google ở nơi pháp luật yêu cầu (ví dụ EEA, Anh, Thuỵ Sĩ và một số bang của Mỹ)
-và trên iOS là hộp thoại theo dõi của Apple. Bạn có thể đổi lựa chọn bất cứ lúc nào trong ứng dụng tại <em>Cài đặt › Tuỳ chọn quyền riêng tư quảng cáo</em> (khi áp dụng),
+và, ở các phiên bản iOS trước 1.1.2, hộp thoại theo dõi của Apple. Bạn có thể đổi lựa chọn bất cứ lúc nào trong ứng dụng tại <em>Cài đặt › Tuỳ chọn quyền riêng tư quảng cáo</em> (khi áp dụng),
 trong <em>Cài đặt › Quyền riêng tư &amp; Bảo mật › Theo dõi</em> của iOS, hoặc <em>Cài đặt › Quyền riêng tư › Quảng cáo</em> của Android.
 Invoice Pro không có và không yêu cầu quảng cáo.</p>
 <p>Chính sách của các bên: <a href="https://policies.google.com/technologies/partner-sites">Google</a>,
@@ -199,23 +217,33 @@ Invoice Pro không có và không yêu cầu quảng cáo.</p>
 do Google cung cấp (Google Ireland Limited ở EEA, Anh và Thuỵ Sĩ; Google LLC ở nơi khác) với tư cách bên xử lý cho chúng tôi. Các dịch vụ này nhận:</p>
 <ul>
   <li>những bước được dùng, như hoàn tất thiết lập, phát hành hoặc chia sẻ chứng từ, ghi nhận thanh toán, mở màn hình Pro và kết quả mua gói,
-    chỉ kèm loại chứng từ, cách chia sẻ, gói đang dùng và nước, đồng tiền bạn chọn cho doanh nghiệp;</li>
-  <li>một định danh ngẫu nhiên tạo cho lần cài đặt ứng dụng này (không phải IDFA hay Advertising ID; Firebase không thu các định danh đó);</li>
+    chỉ kèm nhãn cố định, giá trị có/không và số đếm: ví dụ loại chứng từ, cách chia sẻ, gói đang dùng, nước, đồng tiền và nghề bạn chọn
+    cho doanh nghiệp, mẫu PDF và màu nhấn chọn lúc thiết lập, số dòng của một bản nháp nhanh;</li>
+  <li>trên Android (và các phiên bản iOS trước 1.1.2), ở bản miễn phí: một quảng cáo đã hiện hoặc không hiện được, kèm vị trí trong ứng dụng, định dạng,
+    mạng quảng cáo cung cấp và doanh thu ước tính của lượt hiển thị đó;</li>
+  <li>trên iPhone và iPad: lượt cài này có đến từ một quảng cáo của chính chúng tôi cho ứng dụng trên App Store (Apple Ads) hay không và, nếu có, mã chiến dịch,
+    nhóm quảng cáo và từ khoá do Apple cung cấp; ứng dụng hỏi Apple một lần cho mỗi lượt cài, không dùng IDFA, và các mã này không định danh bạn.
+    Chúng tôi chỉ dùng chúng để biết quảng cáo nào của chính mình dẫn tới lượt cài và lượt mua;</li>
+  <li>một định danh ngẫu nhiên tạo cho lần cài đặt ứng dụng này và, trên iPhone và iPad, định danh Apple cấp cho các ứng dụng của cùng một nhà phát triển
+    trên thiết bị của bạn (IDFV); không phải IDFA hay Advertising ID, Firebase không thu các định danh đó;</li>
   <li>thông tin thiết bị như dòng máy, hệ điều hành, ngôn ngữ, phiên bản ứng dụng và nước gần đúng suy ra từ địa chỉ IP;</li>
   <li>khi crash: báo cáo kỹ thuật (đoạn mã bị lỗi và trạng thái thiết bị, như bộ nhớ còn trống).</li>
 </ul>
-<p>Dữ liệu này không bao giờ chứa chứng từ, khách hàng, dịch vụ, số tiền, tên hay dữ liệu kinh doanh khác của bạn, và Firebase không được dùng cho quảng cáo.
+<p>Dữ liệu này không bao giờ chứa chứng từ, khách hàng, dịch vụ, số tiền trên chứng từ, tên hay dữ liệu kinh doanh khác của bạn, và Firebase không được dùng để hiển thị hay cá nhân hoá quảng cáo.
+Dự án Firebase của chúng tôi được liên kết với tài khoản Google Ads để Google báo cáo có bao nhiêu lượt cài và lượt mở đầu tiên đến từ quảng cáo
+của chính chúng tôi cho ứng dụng; ứng dụng không gửi định danh quảng cáo nào cho việc này.
 Bạn có thể tắt bất cứ lúc nào trong ứng dụng tại <em>Cài đặt › Quyền riêng tư › Chia sẻ thống kê sử dụng và báo cáo crash</em>; các báo cáo đang chờ gửi sẽ bị xoá.
 Google lưu sự kiện thống kê tối đa 14 tháng và báo cáo crash 90 ngày. Dữ liệu có thể được xử lý trên máy chủ của Google ngoài nước bạn, kể cả ở Mỹ,
 theo Khung bảo vệ dữ liệu EU–Mỹ và các điều khoản hợp đồng mẫu của Google. Xem <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 
 <h2>6. Mua gói</h2>
 <p>Gói đăng ký Invoice Pro do Apple App Store hoặc Google Play bán và thu tiền. Chúng tôi không bao giờ nhận thông tin thanh toán của bạn.
-Ứng dụng đọc trạng thái gói từ cửa hàng ngay trên thiết bị để mở khoá Pro; không có gì về giao dịch được gửi cho chúng tôi.</p>
+Ứng dụng đọc trạng thái gói từ cửa hàng ngay trên thiết bị để mở khoá Pro. Ngoài thống kê sử dụng ở mục 5
+(như gói nào được chọn, giá của gói và giao dịch có thành công hay không, trừ khi bạn đã tắt), không có gì về giao dịch được gửi cho chúng tôi.</p>
 
 <h2>7. Những điều chúng tôi không làm</h2>
 <ul>
-  <li>Không dùng thống kê sử dụng hay báo cáo crash cho quảng cáo, và không gắn chúng với danh tính hay định danh quảng cáo của bạn. Ở bản miễn phí, các bên quảng cáo ở mục 4 đo lường quảng cáo và có thể dùng IDFA hoặc Advertising ID để theo dõi, chỉ khi bạn đồng ý ở nơi luật yêu cầu.</li>
+  <li>Không dùng thống kê sử dụng hay báo cáo crash để hiển thị hay cá nhân hoá quảng cáo, và không gắn chúng với danh tính hay định danh quảng cáo của bạn. Ở bản miễn phí trên Android (và các phiên bản iOS trước 1.1.2), các bên quảng cáo ở mục 4 đo lường quảng cáo và có thể dùng Advertising ID hoặc IDFA để theo dõi, chỉ khi bạn đồng ý ở nơi luật yêu cầu. Từ phiên bản 1.1.2, ứng dụng iOS không theo dõi bạn.</li>
   <li>Không bán dữ liệu bạn nhập hay chia sẻ với đối tác quảng cáo.</li>
   <li>Không thu thập dữ liệu trẻ em: ứng dụng là công cụ kinh doanh, không hướng tới trẻ em.</li>
 </ul>
@@ -228,9 +256,9 @@ Dữ liệu do bên quảng cáo và bên cung cấp tỷ giá xử lý được
 
 <h2>9. Quyền của bạn</h2>
 <p>Bạn có thể xem, sửa, xuất (sao lưu) và xoá dữ liệu kinh doanh trên thiết bị ngay trong ứng dụng.
-Tuỳ nơi bạn sống (ví dụ GDPR, luật bảo vệ dữ liệu cá nhân của Việt Nam hoặc luật các bang của Mỹ), bạn có thể rút lại đồng ý quảng cáo cá nhân hoá
+Tuỳ nơi bạn sống (ví dụ GDPR, luật bảo vệ dữ liệu cá nhân của Việt Nam hoặc luật các bang của Mỹ), bạn có thể rút lại đồng ý quảng cáo cá nhân hoá (ở nơi có quảng cáo, mục 4)
 bất cứ lúc nào bằng các tuỳ chọn ở trên và liên hệ các bên quảng cáo về dữ liệu họ xử lý. Căn cứ xử lý: sự đồng ý của bạn với quảng cáo cá nhân hoá và truy cập bộ nhớ thiết bị;
-lợi ích chính đáng trong việc hiển thị quảng cáo không cá nhân hoá và chống gian lận ở bản miễn phí, và trong việc giữ cho ứng dụng chạy ổn định và cải thiện nó
+lợi ích chính đáng trong việc hiển thị quảng cáo không cá nhân hoá và chống gian lận ở bản miễn phí (ở nơi có quảng cáo, mục 4), và trong việc giữ cho ứng dụng chạy ổn định và cải thiện nó
 bằng thống kê sử dụng và báo cáo crash ở mục 5, mà bạn có thể phản đối bất cứ lúc nào bằng công tắc trong ứng dụng. Mọi câu hỏi hay yêu cầu, xin gửi tới
 <a href="mailto:ngducminhvblc@gmail.com">ngducminhvblc@gmail.com</a>.</p>
 
